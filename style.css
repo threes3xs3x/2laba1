@@ -1,0 +1,382 @@
+/* 1. УНИВЕРСАЛЬНЫЙ СЕЛЕКТОР */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+/* 2. СЕЛЕКТОРЫ ПО ТЕГУ */
+body {
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+h2 {
+    font-size: 1.8em;
+    margin-bottom: 15px;
+    border-bottom: 2px solid;
+    padding-bottom: 8px;
+}
+
+h3 {
+    font-size: 1.4em;
+    margin-bottom: 12px;
+}
+
+p {
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+ul {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+footer {
+    margin-top: 40px;
+    padding: 25px;
+    background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+    border-radius: 15px;
+    color: white;
+}
+
+/* 3. СЕЛЕКТОРЫ ПО КЛАССУ */
+.main-title {
+    font-size: 3em;
+    letter-spacing: 2px;
+    color: #ff6b6b !important;
+    text-transform: uppercase;
+}
+
+.nav-list {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.link {
+    display: inline-block;
+    padding: 12px 25px;
+    border: 2px solid transparent;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.special-link {
+    font-weight: 700;
+    transform: scale(1.05);
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.post {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.post:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.sidebar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.widget {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* ПЕРЕРАБОТАННЫЙ БЛОК С РОЗОВЫМ ЗАГОЛОВКОМ */
+.widget:first-child {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border-left: 4px solid #ff69b4;
+}
+
+.widget:first-child h3 {
+    color: #ff69b4 !important;
+    font-size: 1.4em;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #ff69b4;
+}
+
+.important-widget {
+    border-left: 5px solid #8b0000;
+    background: linear-gradient(135deg, #fff 0%, #f8f9fa 100%);
+}
+
+.color-list li {
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    background-color: #f8f9fa;
+    border-left: 3px solid transparent;
+}
+
+.color-list li:hover {
+    transform: translateX(5px);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.highlighted {
+    font-weight: 700;
+    transform: scale(1.02);
+}
+
+.note {
+    font-style: italic;
+    padding: 15px;
+    background-color: #fff5f5;
+    border-radius: 8px;
+    border-left: 4px solid #8b0000;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.submit-btn {
+    align-self: flex-start;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* 4. СЕЛЕКТОРЫ ПО ИДЕНТИФИКАТОРУ */
+#first-post {
+    border: 3px solid #ffa500;
+    background: linear-gradient(135deg, #fffaf0 0%, #ffffff 100%);
+}
+
+#name {
+    padding: 12px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+#name:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+/* 5. АТРИБУТНЫЕ СЕЛЕКТОРЫ */
+[href="#"] {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: inherit;
+}
+
+[href="#"]:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    transform: translateY(-2px);
+}
+
+[placeholder="Белый"] {
+    background-color: #ffffff;
+    color: #333;
+}
+
+[placeholder="Белый"]::placeholder {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* 6. ПСЕВДОКЛАССЫ И ПСЕВДОЭЛЕМЕНТЫ */
+.post:nth-child(1) h2 {
+    color: #ffa500 !important;
+}
+
+.post:nth-child(2) h2 {
+    color: #800080 !important;
+}
+
+.post:nth-child(2) p {
+    color: #800080 !important;
+}
+
+.important-widget h3 {
+    color: #800020 !important;
+}
+
+.link:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    transform: translateY(-2px);
+}
+
+.special-link:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+    transform: scale(1.1);
+}
+
+.color-list li:nth-child(1) {
+    color: #808080 !important;
+    border-left-color: #808080;
+}
+
+.color-list li:nth-child(2) {
+    color: #8b4513 !important;
+    border-left-color: #8b4513;
+}
+
+.highlighted {
+    color: #000000 !important;
+    background-color: #f8f9fa !important;
+    border-left: 3px solid #000000 !important;
+    padding: 10px 15px !important;
+    margin-bottom: 8px !important;
+    border-radius: 8px !important;
+    transition: all 0.3s ease !important;
+    font-weight: normal !important;
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+.highlighted:hover {
+    transform: translateX(5px) !important;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1) !important;
+}
+
+/* Псевдоэлементы */
+.post::before {
+    content: "📝 ";
+    font-size: 1.2em;
+}
+
+.widget::after {
+    content: "";
+    display: block;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #667eea, transparent);
+    margin-top: 15px;
+}
+
+.note::before {
+    content: "💡 ";
+    margin-right: 5px;
+}
+
+/* 7. СЕЛЕКТОРЫ ПОТОМКОВ */
+.nav-list li a {
+    display: block;
+    text-align: center;
+}
+
+.content .post p {
+    font-size: 1.1em;
+    text-align: justify;
+}
+
+.sidebar .widget ul li {
+    padding-left: 20px;
+    position: relative;
+}
+
+.sidebar .widget ul li::before {
+    content: "•";
+    position: absolute;
+    left: 8px;
+    color: inherit;
+    font-weight: bold;
+}
+
+/* 8. СЕЛЕКТОРЫ СОСЕДЕЙ */
+h1 + nav {
+    margin-top: 20px;
+}
+
+.widget h3 + ul {
+    margin-top: 10px;
+}
+
+.form label + input {
+    margin-top: 5px;
+}
+
+/* ЦВЕТА ТЕКСТА ПО УСЛОВИЮ */
+.link { color: #008000 !important; }
+.special-link { color: #0000ff !important; }
+.nav-list li:nth-child(3) .link { color: #ffff00 !important; }
+#first-post p { color: #ffa500 !important; }
+.important-widget .note { color: #800020 !important; }
+.submit-btn { color: #000000 !important; background-color: #f8f9fa; }
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .content {
+        grid-template-columns: 1fr;
+    }
+    
+    .sidebar {
+        grid-template-columns: 1fr;
+    }
+    
+    .nav-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    h1 {
+        font-size: 2em;
+    }
+}
